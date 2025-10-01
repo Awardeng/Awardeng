@@ -1,0 +1,18 @@
+sky:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    host: 113.44.203.30
+    port: 5432
+    database: postgres
+    username: share
+    password: share@6664
+
+
+#sky:
+#  datasource:
+#    driver-class-name: org.postgresql.Driver
+#    host: 172.39.56.3
+#    port: 5432
+#    database: postgres
+#    username: share
+#    password: 666..tww
